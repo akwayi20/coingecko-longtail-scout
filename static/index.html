@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>LongTail Scout — token due-diligence agent</title>
+<style>
+body{font-family:system-ui,sans-serif;margin:0;background:#0b1220;color:#e8eefc}
+main{max-width:920px;margin:0 auto;padding:32px 20px}
+.card{background:#131c30;border:1px solid #26355a;border-radius:16px;padding:20px;margin:16px 0}
+input,select,button{padding:10px 12px;border-radius:10px;border:1px solid #33477a;background:#0e1628;color:#e8eefc}
+button{background:#16a34a;border:0;font-weight:700;cursor:pointer}
+.score{font-size:44px;font-weight:800}.badge{display:inline-block;padding:2px 10px;border-radius:999px;background:#26355a}
+.high{color:#f87171}.watch{color:#fbbf24}.info{color:#34d399}small{color:#9fb0d0}
+pre{white-space:pre-wrap;background:#0e1628;padding:12px;border-radius:10px;overflow:auto}
+</style></head><body><main>
+<h1>🦎 LongTail Scout</h1>
+<p>Token due-diligence agent for the CoinGecko × Superteam Long Tail hackathon (AI Agents track).
+Every flag cites its evidence. <strong>Not financial advice.</strong></p>
+<div class="card">
+<label>Token <input id="q" value="meme" size="18"></label>
+<label>Mode <select id="mode"><option value="0">Demo (labelled sample)</option><option value="1">Live (CoinGecko key)</option></select></label>
+<label>Lang <select id="lang"><option value="en">EN</option><option value="fr">FR</option></select></label>
+<button id="go">Run agent</button>
+<p><small>Demo tokens: <code>solana</code>, <code>meme</code>. Live mode needs COINGECKO_API_KEY on the server.</small></p>
+</div>
+<div id="out"></div>
+<script>
+const out=document.getElementById('out');
+async function run(){
+ out.innerHTML='<div class="card">Agent working: gathering CoinGecko + Solana evidence…</div>';
+ const q=document.getElementById('q').value, live=document.getElementById('mode').value, lang=document.getElementById('lang').value;
+ const r=await fetch(`/api/report?q=${encodeURIComponent(q)}&live=${live}&lang=${lang}`);
+ const d=await r.json();
+ if(d.error){out.innerHTML=`<div class="card"><strong>Error:</strong> ${d.error}</div>`;return;}
+ const flags=d.flags.map(f=>`<li><span class="${f.severity}"><strong>[${f.severity}] ${f.code}</strong></span> (+${f.points}) — ${f.evidence}. ${f.explanation}</li>`).join('')||'<li>No flags triggered.</li>';
+ out.innerHTML=`<div class="card"><span class="badge">${d.mode}${d.sample_data?' · SAMPLE DATA':''}</span>
+ <h2>${d.token.name} (${d.token.symbol})</h2><div class="score">${d.risk_score_0_100}/100</div>
+ <p>${d.summary}</p><p><small>${d.attribution} · confidence ${(d.confidence_0_1*100).toFixed(0)}% · missing: ${d.missing_data.join(', ')||'none'}</small></p>
+ <h3>Risk flags</h3><ul>${flags}</ul><h3>Agent trace</h3><pre>${d.trace.join('\n')}</pre>
+ <p><small>${d.disclaimer}</small></p></div>`;
+}
+document.getElementById('go').onclick=run; run();
+</script></main></body></html>
