@@ -122,3 +122,10 @@ language model.
 ## Licence
 
 MIT — see [LICENSE](LICENSE).
+
+
+## Live-data proof (2026-12-15 19:53 UTC)
+
+![Live report](assets/live-report.svg)
+
+Live CoinGecko Demo API run on BONK. Data by CoinGecko API.
