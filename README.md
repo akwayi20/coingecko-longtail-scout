@@ -1,7 +1,7 @@
 # 🦎 LongTail Scout — token due-diligence agent
 
 **Long Tail: a CoinGecko API Hackathon on Solana · AI Agents track**
-Built during the hackathon window (1–15 Dec 2026) by Akwayi Mpah ([@akwayi20](https://github.com/akwayi20)), Cameroon — IT/network administration and cybersecurity instructor, M-Tech student in IT and Cybersecurity, English/French.
+Built during the hackathon window (1–15 Dec 2026) by Akwayi Mpah ([@akwayi20](https://github.com/akwayi20)), Cameroon.
 
 Give the agent a token. It gathers CoinGecko market/onchain data plus Solana
 mainnet facts, then writes a plain-English (or French) risk memo in which
