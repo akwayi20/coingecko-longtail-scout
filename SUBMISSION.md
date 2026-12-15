@@ -8,14 +8,14 @@ https://superteam.fun/earn/listing/long-tail-ai-agents-with-coingecko-data/
 
 - **Project name:** LongTail Scout — token due-diligence agent
 - **Track:** AI Agents
-- **Live app / demo link:** [GitHub repo URL — agent has no hosted UI; brief allows repo link]
+- **Live app / demo link:** https://github.com/akwayi20/coingecko-longtail-scout
+  (agent has no hosted UI; brief allows repo link)
 - **Public GitHub repo:** https://github.com/akwayi20/coingecko-longtail-scout
-  [NOT YET CREATED — Muse GitHub App returned 403 "Resource not accessible by
-  integration" on create_repository, 14 Dec 2026. Daba/parent: create the empty
-  public repo with this exact name, select it for the Muse GitHub App, then
-  snapshot-push the 20 text files (PNG/MP4 are binary and stay local).
+  (published 14 Dec 2026, commit 63be39c, 20 text files; PNG/MP4 assets stay local)
 - **Demo video (≤3 min, public):** https://youtu.be/l0PO5toXL3E (32s, Akwayi AI Studios, published 14 Dec 2026, checks: no issues found)
-- **Team / X:** Akwayi Mpah (solo, Cameroon) — X: @MpahGilles [confirm handle before submit]
+- **Team / X:** Akwayi Mpah (solo, Cameroon) — X: @MpahGilles
+- **Status:** SUBMITTED 14 Dec 2026 via Superteam Earn — "Submission Received —
+  Your submission was successfully sent". Editable until the deadline above.
 
 **Description:**
 LongTail Scout is a token due-diligence agent for long-tail Solana tokens.
@@ -47,12 +47,12 @@ report. No wallet, signing or transactions.
 **Built during hackathon:** entire project built 14 Dec 2026 for Long Tail;
 no pre-existing codebase. AI assistance disclosed in README.
 
-## Remaining gates before submit (parent/Daba)
-1. Public GitHub repo URL (publish step).
-2. Public demo video link (record per docs/DEMO-SCRIPT.md or upload assets/demo.mp4).
-3. Superteam Earn sign-in + submission through the track listing.
-4. Public Solana receiving address for USDC payout — do NOT use the Base/EVM address.
-5. Optional but recommended: live-mode run with a real CoinGecko key
-   (free Demo key via CoinGecko account, or Analyst claim — claim form
-   closed 12 Dec 23:59 UTC) and build-in-public X post tagging
-   @coingecko_api and @superteam.
+## Remaining optional strengtheners (edit window closes 15 Dec 23:59 UTC)
+1. Live-mode run with a real CoinGecko key (free Demo key via CoinGecko
+   account; Analyst claim form closed 12 Dec 23:59 UTC) — add a live report
+   screenshot to the README so judges see real CoinGecko data, not only
+   labelled demo samples. Never commit the key.
+2. Build-in-public X post tagging @coingecko_api and @superteam, then add the
+   tweet link to the Superteam submission (optional field, currently blank).
+3. Public Solana receiving address for USDC payout if selected — do NOT use
+   the Base/EVM address. Results 22 Dec 2026.
